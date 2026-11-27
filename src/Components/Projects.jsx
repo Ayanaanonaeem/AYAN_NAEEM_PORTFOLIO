@@ -34,7 +34,7 @@ const projects = [
     type: "FINAL YEAR PROJECT",
     liveLink: "https://streamxcoder.onrender.com",
     githubLink: "https://github.com/ssuetfyp2022f/streamXcoder",
-    image: "/projects/streamXcoder.png",
+    image: "/projects/stream.png",
     featured: true,
     number: "01",
   },
@@ -100,6 +100,27 @@ const projects = [
     image: "/projects/shopora.png",
     number: "05",
   },
+  {
+  id: 6,
+  title: "Aurel E-Commerce",
+  subtitle: "Shop smarter. Live better.",
+  description:
+    "A modern e-commerce store featuring product browsing, API integration, and a functional shopping cart where users can add, remove, and view products in their cart.",
+  technologies: [
+    "React.js",
+    "Tailwind CSS",
+    "DummyJSON API",
+    "React Hooks",
+    "Context API",
+    ],
+  category: "Frontend",
+  type: "E-COMMERCE PROJECT",
+  liveLink: "https://ecommerce-website-7fcdi51aw-donthave3.vercel.app/",
+  githubLink: "",
+  image: "/projects/ecom.png",
+  featured: false,
+  number: "06",
+},
   
 ];
 
@@ -128,7 +149,7 @@ function ProjectImage({ project }) {
           alt={`${project.title} website preview`}
           loading="lazy"
           onError={() => setImageError(true)}
-          className="absolute inset-0 h-full w-full object-cover object-top transition-transform duration-700 group-hover:scale-[1.035]"
+          className="absolute inset-0 h-full w-full object-cover   object-top transition-transform duration-700 group-hover:scale-[1.035]"
         />
       )}
 
